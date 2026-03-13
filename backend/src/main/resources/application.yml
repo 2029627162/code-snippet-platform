@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: code-snippet-platform
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/codesnippet_platform?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true&useSSL=false
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    username: root
+    password: 123456
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+app:
+  jwt:
+    secret: very-secure-demo-secret-key-for-code-snippet-platform-2026

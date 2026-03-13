@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: code-snippet-platform-test
+  datasource:
+    url: jdbc:h2:mem:codesnippet-test;MODE=MYSQL;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 0
+
+app:
+  jwt:
+    secret: very-secure-demo-secret-key-for-code-snippet-platform-2026
